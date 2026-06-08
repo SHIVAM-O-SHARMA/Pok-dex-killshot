@@ -1,0 +1,10 @@
+services:
+  pokedex:
+    image: pokedex-ssl:v5
+    container_name: pokedex-ssl
+    ports:
+      - "8080:80"
+      - "8443:443"
+    restart: unless-stopped
+
+
